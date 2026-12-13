@@ -24,8 +24,3 @@ We're building towards a comprehensive open-source research and trading platform
   <a href="https://github.com/tubby-labs-research/tubby-quant"><strong>Explore the project →</strong></a>
 </p>
 
-### A little background
-
-Tubby Labs grew out of our WorldQuant International Quant Championship team, where we developed agent-assisted workflows for generating and testing factors. My physics research has involved modelling the electrical behaviour of quantum-dot LEDs.
-
-I like projects where mathematical reasoning, useful software and careful experiments meet.
