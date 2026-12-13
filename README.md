@@ -2,25 +2,12 @@
   <img src="assets/header.svg" alt="Brian Xu — Physics, modelling and open source" width="100%" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/tubby-labs-research/tubby-quant">Tubby Quant</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/tubby-labs-research">Tubby Labs</a>
-</p>
+I'm Brian, a physics student at the University of Oxford.
 
-I'm Brian, a physics student at the **University of Oxford**. I enjoy using mathematical models to understand real-world behaviour, and building tools to test those models against data.
+### [Stellar dynamics · NGC 3201](https://github.com/Birdy-74/ngc3201-dynamics)
 
-### Building · Tubby Quant
+As a Frontier Fellow, I'm studying stellar dynamics with Professor James Binney. I use Gaia and Hubble observations to explore what the motions of stars in NGC 3201 can tell us about the mass hidden at its centre.
 
-I lead **[Tubby Quant](https://github.com/tubby-labs-research/tubby-quant)** with a small team of students at Oxford and Cambridge. It's an Apache-2.0 Python framework for quantitative research and backtesting.
+### [Tubby Quant](https://github.com/tubby-labs-research/tubby-quant)
 
-- **Research:** price/volume data and SEC fundamentals, with fast factor screening.
-- **Validation:** Qlib-backed backtests and reports for exploring selected strategies in more detail.
-- **Workflow:** AI agents help with research and development, with human direction, review and testing.
-
-We're building towards a comprehensive open-source research and trading platform for small hedge funds. Our current focus is daily US equities.
-
-<p>
-  <a href="https://github.com/tubby-labs-research/tubby-quant"><strong>Explore the project →</strong></a>
-</p>
-
+I lead a small team of Oxford and Cambridge students building an open-source Python toolkit for testing trading strategies. Lately, we've been using machine learning to combine signals from market data and company filings.
